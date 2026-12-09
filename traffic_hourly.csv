@@ -1,0 +1,4 @@
+time,name,lat,lon,currentSpeed,freeFlowSpeed,congestion,confidence
+2026-12-09T18:05+07:00,BenThanh,10.7725,106.6980,21,32,0.344,0.846703
+2026-12-09T18:05+07:00,CauBinhLoi,10.8020,106.7090,39,39,0.0,1
+2026-12-09T18:05+07:00,NgaTuHangXanh,10.8018,106.7110,21,30,0.3,0.6
